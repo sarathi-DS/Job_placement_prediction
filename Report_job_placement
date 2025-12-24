@@ -1,0 +1,28 @@
+Job Placement Prediction
+
+This project predicts whether a student will get placed or not using machine learning.
+
+Dataset
+
+The dataset includes student academic scores, test results, and basic background details such as education board, specialization, and work experience.
+
+Approach
+
+I prepared the data by encoding categorical values and scaling numerical features.
+A machine learning pipeline was used to handle preprocessing and model training together.
+
+Model
+
+I used a Support Vector Machine (SVM) model to classify students as placed or not placed.
+
+Evaluation
+
+The model was evaluated using accuracy, confusion matrix, classification report, and ROC curve.
+
+Learning Outcome
+
+This project helped me understand data preprocessing, model building, and evaluation in a simple and practical way.
+
+Tools
+
+Python, Pandas, Scikit-learn, Matplotlib, Seaborn
